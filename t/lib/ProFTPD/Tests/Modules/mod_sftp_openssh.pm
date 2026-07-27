@@ -223,7 +223,7 @@ sub openssh_auth_publickey_rsa {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_unsupported_key_type {
@@ -325,7 +325,7 @@ sub openssh_auth_publickey_unsupported_key_type {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_bad_key_data {
@@ -427,7 +427,7 @@ sub openssh_auth_publickey_bad_key_data {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_without_comment {
@@ -528,7 +528,7 @@ sub openssh_auth_publickey_without_comment {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_empty_file {
@@ -631,7 +631,7 @@ sub openssh_auth_publickey_empty_file {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_blank_file {
@@ -734,7 +734,7 @@ sub openssh_auth_publickey_blank_file {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_comments_file {
@@ -837,7 +837,7 @@ sub openssh_auth_publickey_comments_file {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_rsa_with_option_command {
@@ -941,7 +941,7 @@ sub openssh_auth_publickey_rsa_with_option_command {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_rsa_with_option_from {
@@ -1045,7 +1045,7 @@ sub openssh_auth_publickey_rsa_with_option_from {
   server_stop($setup->{pid_file});
   $self->assert_child_ok($pid);
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_rsa_with_option_no_touch_required {
@@ -1177,7 +1177,7 @@ sub openssh_auth_publickey_rsa_with_option_no_touch_required {
     $ex = $@;
   }
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 sub openssh_auth_publickey_rsa_with_option_verify_required {
@@ -1309,7 +1309,7 @@ sub openssh_auth_publickey_rsa_with_option_verify_required {
     $ex = $@;
   }
 
-  test_cleanup($setup->{log_file}, $ex);
+  test_cleanup($setup, $ex);
 }
 
 1;
